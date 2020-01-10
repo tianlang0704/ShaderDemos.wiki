@@ -1,3 +1,4 @@
 第一阶段：十二个shader demo效果
-风雨：![](https://images.app.goo.gl/cFkRPdcvQvNs4qnn8)
+风雨：![风雨](https://images.app.goo.gl/cFkRPdcvQvNs4qnn8)
+
 第二阶段：输出一个产品  “篮球赛分组选人系统”，就是把第一阶段的shader 用到这个系统里面， 够炫酷够浮夸。
